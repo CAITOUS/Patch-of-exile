@@ -16,3 +16,9 @@ The application assigns a random browser identifier in an HttpOnly cookie, lasti
 5. Open the assigned vercel.app domain. Vote in one browser and check another within three seconds. Test switching and removing a vote, reload persistence and ticker navigation.
 
 Anonymous browser cookie identity, one current reaction per patch entry per cookie. Clearing cookies bypasses identity; not a verified-person poll. Server rate limit is per cookie. Public launch at scale needs stronger anti-abuse, pagination/caching and load testing. Feed polls every three seconds; not a WebSocket subscription. No historical local votes imported. Do not expose the service key. Database setup and hosted integration have not been tested here.
+
+## Community contributions
+Fork the [community repository](https://github.com/CAITOUS/Patch-of-exile/fork) and read [CONTRIBUTING.md](CONTRIBUTING.md). Only complete, functional, previewable builds or adjustments will be reviewed for integration. Trusted, passionate Ezomytes may be invited to share repository moderation and maintenance at the project owner's discretion.
+
+## Site build version
+The website version is independent of the Path of Exile 2 patch version. Update `version.json` for each release and keep the footer fallback version in both HTML pages aligned. Initial site version: 0.1.0.
