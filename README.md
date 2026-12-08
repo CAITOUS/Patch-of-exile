@@ -1,17 +1,8 @@
-# Patch of Exile
+# Deploy Patch Atlas
+1. Create a Supabase project. Run schema.sql in its SQL Editor.
+2. Upload this directory to a new GitHub repository (do not include secrets).
+3. Import that repository in Vercel, framework preset Other, no build command.
+4. Set SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY in Vercel project environment variables. Use the project URL and server-only service role key. Redeploy.
+5. Open the assigned vercel.app domain. Vote in one browser and check another within three seconds. Test switching and removing a vote, reload persistence and ticker navigation.
 
-An unofficial community utility for exploring Path of Exile 2 patch notes through interconnected taxonomy and community reactions.
-
-## Independence and attribution
-
-Patch of Exile is an independent, unofficial fan project. It is not affiliated with, endorsed, sponsored, or operated by Grinding Gear Games. Path of Exile, Path of Exile 2, and associated names, trademarks, artwork and game content belong to their respective rights holders, including Grinding Gear Games. All rights in third-party material are reserved by their respective owners. No ownership of game intellectual property is claimed.
-
-Community reactions and inferred build associations are not official balance assessments. Consult the [official game website](https://pathofexile2.com/) for authoritative information. [PoE Ninja](https://poe.ninja/) and [PoE2DB](https://poe2db.tw/us/) are independent reference resources, not project partners.
-
-## Deployment
-
-The application package requires Vercel and Supabase. Application files are pending import. Do not deploy this documentation-only state.
-
-## Rights
-
-Attribution does not grant permission to redistribute third-party assets or patch text. Review applicable terms and permissions before public release.
+Anonymous browser cookie identity, one current reaction per patch entry per cookie. Clearing cookies bypasses identity; not a verified-person poll. Server rate limit is per cookie. Public launch at scale needs stronger anti-abuse, pagination/caching and load testing. Feed polls every three seconds; not a WebSocket subscription. No historical local votes imported. Do not expose the service key. Database setup and hosted integration have not been tested here.
