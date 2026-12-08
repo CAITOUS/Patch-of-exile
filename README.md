@@ -1,3 +1,13 @@
+# Patch of Exile
+
+Independent, unofficial community patch atlas. Not affiliated with, endorsed, sponsored or operated by Grinding Gear Games. Path of Exile, Path of Exile 2 and related trademarks and game content belong to their respective rights holders. All third-party rights reserved. Community reactions and inferred associations are unofficial. Visual styling is independently created; do not extract game assets or use official logos.
+
+Sources: [Official game website](https://pathofexile2.com/), [patch reference](https://pathofexile2.com/community/post/683), [PoE Ninja](https://poe.ninja/), [PoE2DB](https://poe2db.tw/us/). Verify source version and redistribution permissions before release.
+
+## Voting privacy
+The application assigns a random browser identifier in an HttpOnly cookie, lasting up to one year. The database stores that identifier, patch ID, reaction and event timestamps. Public feed displays patch reactions, not voter identifiers. Clearing cookies does not delete historical database records. Operator must establish retention and deletion procedures before public launch.
+
+## Deployment
 # Deploy Patch Atlas
 1. Create a Supabase project. Run schema.sql in its SQL Editor.
 2. Upload this directory to a new GitHub repository (do not include secrets).
